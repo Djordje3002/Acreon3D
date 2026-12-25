@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090f0e">
+  <meta name="description" content="Explore Acreon’s interactive 3D farm, compare crop yields and manage simulated irrigation and deliveries.">
+  <title>Acreon — Farm intelligence</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="three.min.js"></script>
+  <script defer src="farm.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <button class="brand" title="Return to overview" aria-label="Acreon home"><img src="mark.svg" alt="">Acreon</button>
+  <span class="rule"></span>
+  <button id="estate" class="picker"><i data-i="pin"></i><span>Willow Creek Farm</span><i data-i="down"></i></button>
+  <button id="season" class="picker"><i data-i="calendar"></i><span>Season 2026</span><i data-i="down"></i></button>
+  <div class="spacer"></div>
+  <button id="weather" title="Weather forecast"><i data-i="sun"></i><b>24°C</b><span>Clear sky</span></button>
+  <span class="rule last"></span>
+  <button id="alerts" class="round" aria-label="Notifications"><i data-i="bell"></i><em></em></button>
+  <button id="settings" title="Preferences" aria-label="Preferences"><i data-i="gear"></i></button>
+</header>
+<main>
+  <section id="stage" aria-label="Farm map">
+    <div id="scene"><canvas id="land" aria-label="Interactive farm. Drag to orbit and use the wheel to zoom." tabindex="0"></canvas><div id="labels"></div></div>
+    <nav aria-label="Analysis layers"></nav>
+    <div id="tools" class="glass">
+      <button id="plus" aria-label="Zoom in" title="Zoom in"><i data-i="plus"></i></button>
+      <button id="minus" aria-label="Zoom out" title="Zoom out"><i data-i="minus"></i></button>
+      <button id="center" aria-label="Reset view" title="Reset view"><i data-i="focus"></i></button>
+      <button id="expand" aria-label="Expand map" title="Expand map"><i data-i="expand"></i></button>
+    </div>
+    <button id="north" title="Face north" aria-label="Face north"><span>N</span><svg viewBox="0 0 24 28"><path fill="currentColor" d="M12 1 4 23l8-5 8 5Z"/><path fill="#5e8a78" d="M12 1v17l8 5Z"/></svg></button>
+    <div id="bottom">
+      <div id="modes" class="glass">
+        <button data-v="3D" aria-pressed="true"><i data-i="cube"></i>3D</button>
+        <button data-v="Orbit" aria-pressed="false"><i data-i="orbit"></i>Orbit</button>
+        <button data-v="2D" aria-pressed="false"><i data-i="map"></i>2D map</button>
+      </div>
+      <div id="sim"><em></em><span>Simulation</span><b>·</b><span id="size"></span></div>
+      <div class="glass" id="extras">
+        <button id="light" title="Switch lighting" aria-label="Switch lighting"><i data-i="moon"></i></button>
+        <button id="pause" title="Pause motion" aria-label="Pause motion"><i data-i="pause"></i></button>
+        <button id="camera" title="Save map image" aria-label="Save map image"><i data-i="camera"></i></button>
+      </div>
+    </div>
+    <div id="hint" role="status"></div>
+  </section>
+  <aside aria-label="Farm insights" tabindex="-1"></aside>
+</main>
+<dialog><div id="dialogBody"></div></dialog>
+<noscript>Enable JavaScript to explore the farm.</noscript>
+</body>
+</html>
