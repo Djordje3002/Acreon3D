@@ -1,10 +1,14 @@
-# Acreon3D
+<h1 align="center">Acreon</h1>
 
-[**Explore the farm on GitHub Pages ↗**](https://djordje3002.github.io/Acreon3D/)
+<p align="center">Run a nine-field farm in miniature. Irrigate one plot, compare yields at night and follow the harvest trucks.</p>
 
-Acreon is a browser-based farm simulation. Orbit a miniature landscape, inspect individual crops and watch a decision in the dashboard change the scene. The default farm has nine fields covering a simulated 1,240 hectares.
+<p align="center"><a href="https://djordje3002.github.io/Acreon3D/"><strong>Explore the farm ↗</strong></a> &nbsp; · &nbsp; Three.js · Instanced geometry · Simulation</p>
 
-![Daylight view of the Acreon farm with five crops, storage silos, barns, a pond and wind turbines](overview.jpg)
+[![Daylight view of the Acreon farm with five crops, storage silos, barns, a pond and wind turbines](overview.jpg)](https://djordje3002.github.io/Acreon3D/)
+
+## A decision you can see
+
+At Willow Creek Farm, start the pump on **F04**. Watch the spray above the crop and the moisture reading beside it. The pump cuts out at 75%. Across the simulated 1,240 hectares, the dashboard weights each field by area when it calculates average yield.
 
 ## A quick tour
 
@@ -62,3 +66,5 @@ Both farms use the same illustrative terrain. Field dimensions are schematic. Th
 | `mark.svg` | Original Acreon mark |
 | `overview.jpg`, `yield.jpg` | In-app renders from the map export tool |
 | `three.min.js` | Bundled Three.js r188, distributed under the [MIT license](THREE-LICENSE.txt) |
+
+[Explore the farm ↗](https://djordje3002.github.io/Acreon3D/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
